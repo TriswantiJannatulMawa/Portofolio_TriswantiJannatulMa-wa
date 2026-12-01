@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | Triswanti Jannatul Ma'wa</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100">
+  <!-- Efek Latar Belakang Bintang & Cahaya Pink -->
+  <canvas id="starfield"></canvas>
+  <div class="bg-glow-orb"></div>
+
+  <!-- NAVBAR -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <button class="navbar-toggler border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <i class="bi bi-list text-white fs-3"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#home">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">ABOUT ME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">SKILLS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">PROJECTS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">EXPERIENCE</a></li>
+          <li class="nav-item"><a class="nav-link" href="#certifications">CERTIFICATIONS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li> 
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. HOME / HERO SECTION -->
+  <section id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <p class="hero-greeting">Hallo</p>
+          <h1 class="hero-title">I'm Triswanti Jannatul Ma'wa</h1>
+          <p class="hero-role">Informatics Engineering Student <span>||</span> Aspiring Software Developer</p>
+          <p class="hero-tagline">
+            Saya adalah mahasiswa Teknik Informatika yang memiliki ketertarikan dalam<strong> pengembangan perangkat lunak, pengembangan web, dan teknologi berbasis kecerdasan buatan.</strong> Saya senang mengeksplorasi ide, merancang antarmuka yang menarik dan mudah digunakan, serta mengembangkan solusi digital melalui teknologi
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contact" class="btn btn-pink">Let's Talk</a>
+            <!-- GANTI: Simpan file PDF CV kamu di folder ini dengan nama CV_Triswanti.pdf -->
+            <a href="CV_Triswanti.pdf" target="_blank" class="btn btn-outline-pink">
+              <i class="bi bi-download me-2"></i>Download CV
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-photo-wrapper">
+            <div class="hero-photo-box">
+              <!-- GANTI: Timpa file images/foto-profil.jpg dengan foto asli kamu -->
+              <img src="images/foto-profil.jpeg" alt="Triswanti Jannatul Ma'wa">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT ME SECTION -->
+  <section id="about">
+    <div class="container">
+      <p class="section-label">About Me</p>
+      <h2 class="section-title">Mengenal Saya Lebih Dekat</h2>
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="custom-card">
+            <h5 class="fw-bold mb-3">Profil Singkat</h5>
+            <p class="text-secondary lh-lg">
+              Saya adalah mahasiswi Program Studi <strong>Teknik Informatika, Fakultas Teknik, Universitas Trunodjoyo Madura</strong>. yang memiliki minat dalam bidang pengembangan teknologi informasi, khususnya <strong> Web Development, UI/UX Design, Machine Learning, dan Data Science</strong>. <br>
+              Saya tertarik pada proses pengembangan aplikasi, mulai dari merancang tampilan antarmuka yang menarik dan mudah digunakan, memahami kebutuhan pengguna, hingga mengimplementasikan desain tersebut menjadi sebuah aplikasi berbasis web.
+            </p>
+            <p class="text-secondary lh-lg mb-0">
+              Selama menjalani perkuliahan, saya telah mengerjakan berbagai proyek yang membantu saya mengembangkan kemampuan dalam <strong> pemrograman, perancangan sistem, pengolahan data, serta penerapan teknologi</strong> untuk menyelesaikan permasalahan. <br>
+              Saya memiliki semangat untuk terus belajar, mengeksplorasi hal baru, dan mengembangkan kemampuan baik secara mandiri maupun melalui kerja sama tim.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="custom-card">
+            <h5 class="fw-bold mb-3">Informasi Dasar</h5>
+            <ul class="list-unstyled text-secondary mb-0 d-grid gap-3">
+              <li><strong class="text-white">Pendidikan:</strong> S1 Teknik Informatika – Universitas Trunojoyo Madura</li>
+              <li><strong class="text-white">Periode:</strong> 2024 - Sekarang </li>
+              <li><strong class="text-white">Minat Peran:</strong> UI/UX Design, Frontend / Fullstack Web Dev</li>
+              <!-- GANTI: Isi dengan email aktif kamu -->
+              <li><strong class="text-white">Email:</strong> triswanti1395@gmail.com</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SKILLS SECTION -->
+  <section id="skills">
+    <div class="container">
+      <p class="section-label">Skills & Tools</p>
+      <h2 class="section-title">Keahlian Teknis & Desain</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="custom-card">
+            <div class="mb-3 text-white fs-4"><i class="bi bi-vector-pen" style="color: var(--accent-pink);"></i></div>
+            <h5 class="fw-bold mb-3">UI/UX Design</h5>
+            <div>
+              <span class="skill-badge highlight">Figma</span>
+              <span class="skill-badge highlight">Interactive Prototyping</span>
+              <span class="skill-badge highlight">User Flow</span>
+              <span class="skill-badge highlight">Design System</span>
+              <span class="skill-badge highlight">Wireframing</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="custom-card">
+            <div class="mb-3 text-white fs-4"><i class="bi bi-code-slash" style="color: var(--accent-pink);"></i></div>
+            <h5 class="fw-bold mb-3">Web Development</h5>
+            <div>
+              <span class="skill-badge highlight">HTML5 & CSS3</span>
+              <span class="skill-badge highlight">Bootstrap</span>
+              <span class="skill-badge highlight">PHP</span>
+              <span class="skill-badge highlight">MySQL</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge highlight">Python (Streamlit)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="custom-card">
+            <div class="mb-3 text-white fs-4"><i class="bi bi-diagram-3" style="color: var(--accent-pink);"></i></div>
+            <h5 class="fw-bold mb-3">Programming & Database</h5>
+            <div>
+              <span class="skill-badge highlight">Python</span>
+              <span class="skill-badge">C++</span>
+              <span class="skill-badge highlight">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="custom-card">
+            <div class="mb-3 text-white fs-4"><i class="bi bi-diagram-3" style="color: var(--accent-pink);"></i></div>
+            <h5 class="fw-bold mb-3">Mechine Learning & Data Science</h5>
+            <div>
+              <span class="skill-badge highlight">Database Modeling (ERD)</span>
+              <span class="skill-badge highlight">K-Nearest Neighbors (KNN)</span>
+              <span class="skill-badge highlight">Random Forest</span>
+              <span class="skill-badge highlight">Data Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="custom-card">
+            <div class="mb-3 text-white fs-4"><i class="bi bi-diagram-3" style="color: var(--accent-pink);"></i></div>
+            <h5 class="fw-bold mb-3">Tools</h5>
+            <div>
+              <span class="skill-badge highlight">Visual Studio Cpde</span>
+              <span class="skill-badge highlight">Git & GitHub</span>
+              <span class="skill-badge highlight">Jupyter Notebook</span>
+              <span class="skill-badge highlight">KNIME</span>
+              <span class="skill-badge highlight">FIGMA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PROJECTS SECTION -->
+  <section id="projects">
+    <div class="container">
+      <p class="section-label">Featured Projects</p>
+      <h2 class="section-title">Karya & Proyek Pilihan</h2>
+      <div class="row g-4">
+
+        <!-- Project 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="custom-card d-flex flex-column">
+            <!-- GANTI: Timpa file images/project-1.jpg dengan screenshot Figma kamu -->
+            <img src="images/selflove.png" class="project-thumb" alt="UI/UX Checkout Flow">
+            <span class="project-category">UI/UX Design</span>
+            <h5 class="fw-bold mt-1">Reflective Micro Self-Love</h5>
+            <p class="text-secondary small flex-grow-1">
+              Dirancang sebagai aplikasi refleksi sederhana yang membantu pengguna mengenali dan menghargai dirinya melalui tindakan kecil sehari-hari.
+            </p>
+            <div class="d-flex gap-3 mt-3 pt-2 border-top border-secondary border-opacity-25">
+              <!-- GANTI: Masukkan link Figma kamu -->
+              <a href="https://www.figma.com/design/Jl8JAR5srAjctWhtv9pYMG/UI-UX?node-id=0-1&p=f&t=8JLNPyHoaZIMUtIA-0" target="_blank" class="project-link"><i class="bi bi-figma me-1"></i>Lihat Figma</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="custom-card d-flex flex-column">
+            <!-- GANTI: Timpa file images/project-2.jpg dengan screenshot web PHP/MySQL kamu -->
+            <img src="images/MAARS Beauty.png" class="project-thumb" alt="Web PHP MySQL">
+            <span class="project-category">Web Development</span>
+            <h5 class="fw-bold mt-1">MAARS Beauty</h5>
+            <p class="text-secondary small flex-grow-1">
+              Sistem Penjualan Produk Beauty Care dan penjadwalan konsultasi offline. Sistem ini dirancang untuk membantu toko beauty care dalam mengelola penjualan produk serta mengatur jadwal konsultasi pelanggan secara terstruktur.
+            </p>
+            <div class="d-flex gap-3 mt-3 pt-2 border-top border-secondary border-opacity-25">
+              <!-- GANTI: Masukkan link GitHub repository kamu -->
+              <a href="https://github.com/TriswantiJannatulMawa/Sistem-penjualan-skincare" target="_blank" class="project-link"><i class="bi bi-github me-1"></i>Source Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="custom-card d-flex flex-column">
+            <!-- GANTI: Timpa file images/project-3.jpg dengan screenshot web SPK SMART kamu -->
+            <img src="images/cinemora.png" class="project-thumb" alt="SPK SMART Python">
+            <span class="project-category">Web Development</span>
+            <h5 class="fw-bold mt-1">Cinemora</h5>
+            <p class="text-secondary small flex-grow-1">
+              aplikasi web katalog film dan serial lintas platform (mencakup kategori Drakor, Dracin, Film Indonesia, dan Bioskop). Proyek ini memudahkan pengguna menemukan informasi tontonan lengkap beserta platform streaming resminya dalam satu tempat tanpa harus berpindah-pindah aplikasi.
+            </p>
+            <div class="d-flex gap-3 mt-3 pt-2 border-top border-secondary border-opacity-25">
+              <!-- GANTI: Masukkan link GitHub atau demo -->
+              <a href="https://github.com/TriswantiJannatulMawa/Cinemora." target="_blank" class="project-link"><i class="bi bi-github me-1"></i>Source Code</a>
+            </div>
+          </div>
+        </div>
+
+                <!-- Project 3 
+        <div class="col-lg-4 col-md-6">
+          <div class="custom-card d-flex flex-column">
+            <img src="images/spk.png" class="project-thumb" alt="SPK SMART Python">
+            <span class="project-category">Web Development</span>
+            <h5 class="fw-bold mt-1">Sistem Pengambilan Keputusan</h5>
+            <p class="text-secondary small flex-grow-1">
+              Aplikasi web berbasis Python (Streamlit) dan MySQL untuk mengimplementasikan Sistem Pendukung Keputusan (SPK) pemilihan smartphone menggunakan metode SMART (Simple Multi-Attribute Rating Technique).
+            </p>
+            <div class="d-flex gap-3 mt-3 pt-2 border-top border-secondary border-opacity-25">
+              <a href="https://github.com/TriswantiJannatulMawa/spk-pemilihan-smartphone-smart" target="_blank" class="project-link"><i class="bi bi-github me-1"></i>Source Code</a>
+            </div>
+          </div>
+        </div> -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. EXPERIENCE SECTION -->
+  <section id="experience">
+    <div class="container">
+      <p class="section-label">Experience</p>
+      <h2 class="section-title">Pengalaman Organisasi & Akademik</h2>
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <h5 class="fw-bold mt-1">Sekretaris 1 (Badan Pengurus Harian) – UKMFT-ITC</h5>
+            <p class="text-secondary mb-0">
+              Mengelola administrasi surat-menyurat organisasi secara terstruktur, serta memantau progres kinerja dan koordinasi tim pada setiap kepanitiaan program kerja.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <h5 class="fw-bold mt-1">TECHVERSE Participant (Frontend & Android) – GDGoC UTM</h5>
+            <p class="text-secondary mb-0">
+              Menyelesaikan pelatihan teknis selama 4 pertemuan pada peminatan Frontend dan Android Development, berfokus pada penerapan antarmuka pengguna yang responsif dan pengembangan aplikasi.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Oktober 2026</span>
+            <h5 class="fw-bold mt-1">Participant (Artificial Intelligence Track) – Koalisi Summit 2026 x GDGoC UTM</h5>
+            <p class="text-secondary mb-0">
+              Mengikuti konferensi teknologi pada jalur Artificial Intelligence di Universitas Trunodjoyo Madura untuk mendalami penerapan kecerdasan buatan dan perkembangan rekayasa perangkat lunak modern.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">September 2026</span>
+            <h5 class="fw-bold mt-1">Participant – Creative Tech Summit 2026 (GDGoC Trunojoyo x Triple-C)</h5>
+            <p class="text-secondary mb-0">
+              Berpartisipasi dalam seminar inovasi teknologi kreatif yang membahas perpaduan desain digital, pengembangan produk, dan tren industri kreatif di luar perkuliahan.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2025 – 2026</span>
+            <h5 class="fw-bold mt-1">Staff Divisi Minat Bakat – IKAMALA UTM</h5>
+            <p class="text-secondary mb-0">
+              Mengoordinasikan program pengembangan minat dan bakat mahasiswa di bidang tari, olahraga, dan musik, serta mengelola jadwal kegiatan dan kolaborasi antaranggota.
+            </p>
+          </div>
+
+          <div class="timeline-item pb-0">
+            <span class="timeline-date">2025</span>
+            <h5 class="fw-bold mt-1">Staff Divisi Pengkaderan – UKMFT-ITC</h5>
+            <p class="text-secondary mb-0">
+              Berperan aktif dalam proses rekrutmen dan pembinaan anggota baru untuk membentuk kader organisasi yang profesional, komunikatif, dan siap berkontribusi di bidang teknologi informasi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- CERTIFICATIONS SECTION (INDIVIDUAL GLASS FOLDERS) -->
+  <section id="certifications">
+    <div class="container">
+      <p class="section-label">Certifications</p>
+      <h2 class="section-title">Berkas Sertifikat</h2>
+      <div class="row g-4 justify-content-center">
+
+        <!-- Sertifikat 1 -->
+        <div class="col-6 col-sm-4 col-lg-3">
+          <a href="images/gdgoc x triple-c.png" target="_blank" class="single-glass-folder">
+            <div class="sg-folder-back"></div>
+            <div class="sg-folder-sheet">
+              <img src="images/gdgoc x triple-c.png" alt="GDGoC x Triple-C">
+            </div>
+            <div class="sg-folder-front">
+              <span class="sg-badge">2026</span>
+              <h6 class="sg-title">GDGoC x Triple-C</h6>
+              <span class="sg-hint">Lihat Berkas <i class="bi bi-arrow-up-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Sertifikat 2 -->
+        <div class="col-6 col-sm-4 col-lg-3">
+          <a href="images/techverse-1.png" target="_blank" class="single-glass-folder">
+            <div class="sg-folder-back"></div>
+            <div class="sg-folder-sheet">
+              <img src="images/techverse-1.png" alt="TECHVERSE">
+            </div>
+            <div class="sg-folder-front">
+              <span class="sg-badge">2026</span>
+              <h6 class="sg-title">TECHVERSE</h6>
+              <span class="sg-hint">Lihat Berkas <i class="bi bi-arrow-up-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Sertifikat 3 -->
+        <div class="col-6 col-sm-4 col-lg-3">
+          <a href="images/ismart.png" target="_blank" class="single-glass-folder">
+            <div class="sg-folder-back"></div>
+            <div class="sg-folder-sheet">
+              <img src="images/ismart.png" alt="Seminar ISMART">
+            </div>
+            <div class="sg-folder-front">
+              <span class="sg-badge">2026</span>
+              <h6 class="sg-title">Seminar ISMART</h6>
+              <span class="sg-hint">Lihat Berkas <i class="bi bi-arrow-up-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Sertifikat 4 -->
+        <div class="col-6 col-sm-4 col-lg-3">
+          <a href="images/ikamala.png" target="_blank" class="single-glass-folder">
+            <div class="sg-folder-back"></div>
+            <div class="sg-folder-sheet">
+              <img src="images/ikamala.png" alt="IKAMALA UTM">
+            </div>
+            <div class="sg-folder-front">
+              <span class="sg-badge">2025–2026</span>
+              <h6 class="sg-title">IKAMALA UTM</h6>
+              <span class="sg-hint">Lihat Berkas <i class="bi bi-arrow-up-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Sertifikat 5 -->
+        <div class="col-6 col-sm-4 col-lg-3">
+          <a href="images/ghetering.png" target="_blank" class="single-glass-folder">
+            <div class="sg-folder-back"></div>
+            <div class="sg-folder-sheet">
+              <img src="images/ghetering.png" alt="Gathering">
+            </div>
+            <div class="sg-folder-front">
+              <span class="sg-badge">Sertifikat</span>
+              <h6 class="sg-title">Gathering</h6>
+              <span class="sg-hint">Lihat Berkas <i class="bi bi-arrow-up-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Sertifikat 6 -->
+        <div class="col-6 col-sm-4 col-lg-3">
+          <a href="images/kongres.jpeg" target="_blank" class="single-glass-folder">
+            <div class="sg-folder-back"></div>
+            <div class="sg-folder-sheet">
+              <img src="images/kongres.jpeg" alt="Kongres">
+            </div>
+            <div class="sg-folder-front">
+              <span class="sg-badge">Sertifikat</span>
+              <h6 class="sg-title">Kongres</h6>
+              <span class="sg-hint">Lihat Berkas <i class="bi bi-arrow-up-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Sertifikat 7 -->
+        <div class="col-6 col-sm-4 col-lg-3">
+          <a href="images/infinite.jpeg" target="_blank" class="single-glass-folder">
+            <div class="sg-folder-back"></div>
+            <div class="sg-folder-sheet">
+              <img src="images/infinite.jpeg" alt="Infinite">
+            </div>
+            <div class="sg-folder-front">
+              <span class="sg-badge">Sertifikat</span>
+              <h6 class="sg-title">Infinite</h6>
+              <span class="sg-hint">Lihat Berkas <i class="bi bi-arrow-up-right ms-1"></i></span>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT SECTION -->
+  <section id="contact">
+    <div class="container">
+      <div class="custom-card text-center py-5">
+        <p class="section-label">Contact</p>
+        <h2 class="fw-bold mb-3">Mari Terhubung & Berkolaborasi</h2>
+        <p class="text-secondary mx-auto mb-4" style="max-width: 540px;">
+          Saya senang berdiskusi mengenai desain antarmuka, pengembangan web, maupun kesempatan belajar baru. Hubungi saya kapan saja melalui platform berikut.
+        </p>
+        <div class="d-flex justify-content-center flex-wrap gap-3">
+          <!-- GANTI: Sesuaikan email, LinkedIn, dan GitHub -->
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=triswanti1395@gmail.com" target="_blank" class="btn btn-outline-pink contact-btn">
+            <i class="bi bi-envelope-fill me-2"></i>Kirim Email
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="btn btn-outline-pink">
+            <i class="bi bi-linkedin me-2"></i>LinkedIn
+          </a>
+          <a href="https://github.com/TriswantiJannatulMawa" target="_blank" class="btn btn-outline-pink">
+            <i class="bi bi-github me-2"></i>GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container text-center">
+      <p class="mb-0">&copy; 2026 Triswanti Jannatul Ma'wa</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Script otomatis memindahkan warna pink navbar sesuai halaman yang sedang dilihat -->
+  <script>
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+
+    function updateActiveNav() {
+      let currentSectionId = "";
+
+      sections.forEach((section) => {
+        const sectionTop = section.offsetTop - 150;
+        const sectionHeight = section.offsetHeight;
+        if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+          currentSectionId = section.getAttribute("id");
+        }
+      });
+
+      // Jika scroll sudah mentok paling bawah halaman, aktifkan CONTACT
+      if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 50) {
+        currentSectionId = "contact";
+      }
+
+      navLinks.forEach((link) => {
+        link.classList.remove("active");
+        if (link.getAttribute("href") === `#${currentSectionId}`) {
+          link.classList.add("active");
+        }
+      });
+    }
+
+    window.addEventListener("scroll", updateActiveNav);
+    window.addEventListener("load", updateActiveNav);
+
+    // === SCRIPT ANIMASI GEMERLAP BINTANG ===
+    const canvas = document.getElementById("starfield");
+    const ctx = canvas.getContext("2d");
+    let stars = [];
+    const numStars = 95; // Jumlah bintang (bisa diubah sesuai selera)
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    function initStars() {
+      stars = [];
+      for (let i = 0; i < numStars; i++) {
+        // 25% bintang berwarna pink lembut, sisanya putih bersih
+        const isPink = Math.random() < 0.25;
+        stars.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          radius: Math.random() * 1.8 + 0.4,
+          alpha: Math.random(),
+          twinkleSpeed: (Math.random() * 0.02 + 0.005) * (Math.random() < 0.5 ? 1 : -1),
+          driftY: Math.random() * 0.18 + 0.04, // Gerak melayang pelan ke atas
+          color: isPink ? "255, 107, 139" : "255, 255, 255"
+        });
+      }
+    }
+
+    function animateStars() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      stars.forEach((star) => {
+        // Efek berkelip (twinkle)
+        star.alpha += star.twinkleSpeed;
+        if (star.alpha <= 0.1 || star.alpha >= 1) {
+          star.twinkleSpeed *= -1;
+        }
+
+        // Gerak melayang perlahan ke atas
+        star.y -= star.driftY;
+        if (star.y < 0) {
+          star.y = canvas.height;
+          star.x = Math.random() * canvas.width;
+        }
+
+        // Gambar bintang beserta efek pendar (glow)
+        ctx.beginPath();
+        ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${star.color}, ${star.alpha})`;
+        ctx.shadowBlur = star.radius * 5;
+        ctx.shadowColor = `rgba(${star.color}, 0.8)`;
+        ctx.fill();
+      });
+
+      requestAnimationFrame(animateStars);
+    }
+
+    window.addEventListener("resize", () => {
+      resizeCanvas();
+      initStars();
+    });
+
+    resizeCanvas();
+    initStars();
+    animateStars();
+  </script>
+</body>
+</html>
+
+

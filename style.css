@@ -1,0 +1,437 @@
+:root {
+  --bg-dark: #070709;
+  --bg-card: #111116;
+  --bg-card-hover: #181820;
+  --accent-pink: #ff6b8b;
+  --accent-pink-hover: #ff4f75;
+  --text-main: #ffffff;
+  --text-muted: #a1a1aa;
+  --border-subtle: #23232e;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  background-color: rgba(7, 7, 9, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 1.1rem 0;
+}
+
+.nav-link {
+  color: var(--text-muted) !important;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  margin-right: 1.5rem;
+  transition: color 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent-pink) !important;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  padding-top: 85px;
+}
+
+.hero-greeting {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.hero-role {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 0.75rem;
+}
+
+.hero-role span {
+  color: var(--accent-pink);
+}
+
+.hero-tagline {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  max-width: 540px;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.hero-tagline strong {
+  color: var(--accent-pink);
+  font-weight: 600;
+}
+
+/* Buttons */
+.btn-pink {
+  background-color: var(--accent-pink);
+  color: #fff;
+  font-weight: 700;
+  padding: 0.8rem 2rem;
+  border-radius: 6px;
+  border: none;
+  transition: all 0.25s ease;
+}
+
+.btn-pink:hover {
+  background-color: var(--accent-pink-hover);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.btn-outline-pink {
+  border: 1.5px solid var(--accent-pink);
+  color: var(--accent-pink);
+  font-weight: 600;
+  padding: 0.75rem 1.75rem;
+  border-radius: 6px;
+  background: transparent;
+  transition: all 0.25s ease;
+}
+
+.btn-outline-pink:hover {
+  background-color: var(--accent-pink);
+  color: #fff;
+}
+
+/* Profile Photo Frame */
+.hero-photo-wrapper {
+  position: relative;
+  max-width: 340px;
+  margin: 0 auto;
+}
+
+.hero-photo-box {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid var(--border-subtle);
+  background: var(--bg-card);
+  box-shadow: 0 20px 50px rgba(255, 107, 139, 0.12);
+}
+
+.hero-photo-box img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Section Headings */
+section {
+  padding: 90px 0;
+}
+
+.section-label {
+  color: var(--accent-pink);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.section-title {
+  font-size: 2.1rem;
+  font-weight: 800;
+  margin-bottom: 2.5rem;
+}
+
+/* Cards */
+.custom-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 1.75rem;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.custom-card:hover {
+  background-color: var(--bg-card-hover);
+  border-color: rgba(255, 107, 139, 0.45);
+  transform: translateY(-4px);
+}
+
+/* Skill Badges */
+.skill-badge {
+  display: inline-block;
+  background-color: #1c1c26;
+  color: #e4e4e7;
+  border: 1px solid var(--border-subtle);
+  padding: 0.45rem 0.95rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  margin: 0.3rem 0.25rem;
+}
+
+.skill-badge.highlight {
+  border-color: rgba(255, 107, 139, 0.5);
+  color: var(--accent-pink);
+}
+
+/* Project Cards */
+.project-thumb {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1.25rem;
+  background-color: #1c1c26;
+  border: 1px solid var(--border-subtle);
+}
+
+.project-category {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent-pink);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.project-link {
+  color: var(--text-main);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.project-link:hover {
+  color: var(--accent-pink);
+}
+
+/* Experience Timeline */
+.timeline-item {
+  border-left: 2px solid var(--accent-pink);
+  padding-left: 1.5rem;
+  padding-bottom: 2rem;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background-color: var(--accent-pink);
+  border-radius: 50%;
+  position: absolute;
+  left: -7px;
+  top: 5px;
+}
+
+.timeline-date {
+  font-size: 0.85rem;
+  color: var(--accent-pink);
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid var(--border-subtle);
+  padding: 2.5rem 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Efek aktif saat tombol Contact diklik */
+.btn-outline-pink:hover,
+.btn-outline-pink.active {
+  background-color: var(--accent-pink);
+  color: #ffffff;
+  border-color: var(--accent-pink);
+}
+
+/* === EFEK GEMERLAP BINTANG & GLOW === */
+#starfield {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  pointer-events: none; /* Agar tidak menghalangi klik tombol/link */
+}
+
+/* Cahaya pink lembut di latar belakang */
+.bg-glow-orb {
+  position: fixed;
+  top: 15%;
+  right: 10%;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(255, 107, 139, 0.14) 0%, rgba(7, 7, 9, 0) 70%);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+  animation: floatGlow 8s ease-in-out infinite alternate;
+}
+
+@keyframes floatGlow {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(-40px, 30px) scale(1.12);
+  }
+}
+
+/* Membuat kartu sedikit transparan agar kilau bintang terlihat halus di belakangnya */
+.custom-card {
+  background-color: rgba(17, 17, 22, 0.82);
+  backdrop-filter: blur(8px);
+}
+
+.custom-card:hover {
+  box-shadow: 0 10px 30px rgba(255, 107, 139, 0.15);
+}
+
+/* Efek kilau halus pada nama utama di Hero */
+.hero-title {
+  text-shadow: 0 0 28px rgba(255, 107, 139, 0.25);
+}
+
+/* === INDIVIDUAL GLASS FOLDERS (PER SERTIFIKAT) === */
+.single-glass-folder {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 175px;
+  margin-top: 16px;
+  text-decoration: none;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.single-glass-folder:hover {
+  transform: translateY(-6px);
+}
+
+/* Bagian belakang folder + kuping tab */
+.sg-folder-back {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, #241922, #12121a);
+  border: 1px solid rgba(255, 107, 139, 0.38);
+  border-radius: 0 14px 14px 14px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+}
+
+.sg-folder-back::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: -1px;
+  width: 42%;
+  height: 15px;
+  background: #241922;
+  border: 1px solid rgba(255, 107, 139, 0.38);
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Lembar sertifikat yang menyembul di dalam folder */
+.sg-folder-sheet {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  top: 10px;
+  height: 115px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #1c1c26;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transform: rotate(-2deg);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 2;
+}
+
+.sg-folder-sheet img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Efek lembaran terangkat & lurus saat disentuh kursor */
+.single-glass-folder:hover .sg-folder-sheet {
+  transform: rotate(0deg) translateY(-22px) scale(1.03);
+}
+
+/* Penutup depan kaca transparan beraksen pink */
+.sg-folder-front {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 105px;
+  z-index: 3;
+  background: linear-gradient(160deg, rgba(35, 22, 30, 0.86), rgba(14, 14, 20, 0.94));
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 107, 139, 0.5);
+  border-radius: 12px 12px 14px 14px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  text-align: left;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.single-glass-folder:hover .sg-folder-front {
+  border-color: var(--accent-pink);
+  box-shadow: 0 -6px 22px rgba(255, 107, 139, 0.25);
+}
+
+.sg-badge {
+  background-color: var(--accent-pink);
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  margin-bottom: auto;
+}
+
+.sg-title {
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sg-hint {
+  font-size: 0.75rem;
+  color: var(--accent-pink);
+  font-weight: 600;
+}
